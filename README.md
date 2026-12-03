@@ -2,6 +2,8 @@
 [![Rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Biose-dot/late-for-work-20261203/rank.svg)](https://make.fun/competitions/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 [![Reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/Biose-dot/late-for-work-20261203/reward.svg)](https://make.fun/competitions/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
+<!-- Revision note: entry picked from a 20-candidate pairwise tournament;
+     the neighbour's parrot + 7 a.m. are the concrete details that sell it. -->
 # Late for Work — The Parrot Alarm
 
 Entry for **One Line Only: The Late-for-Work Excuse Contest** — one line, one excuse, no traffic jam, no dead alarm clock.
